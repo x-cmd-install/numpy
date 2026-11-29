@@ -14,13 +14,13 @@ x install numpy
 
 ## Code insight
 
-Total: **591,314** lines of code across **1618** files in the top 5 languages.
+Total: **591,419** lines of code across **1618** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 226,778 | 16,093 | 32,340 | 496 |
+| Python | 226,805 | 16,097 | 32,342 | 496 |
 | C | 170,891 | 83,643 | 29,530 | 182 |
-| ReStructuredText | 93,999 | 0 | 25,401 | 681 |
+| ReStructuredText | 94,077 | 0 | 25,428 | 681 |
 | CHeader | 31,747 | 8,008 | 4,492 | 232 |
 | Svg | 20,767 | 11 | 6 | 27 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,510 · **Forks**: 13,081 · **Open issues**: 14,237 · **Contributors**: 1,976
+- **Stars**: 33,536 · **Forks**: 13,083 · **Open issues**: 14,239 · **Contributors**: 1,978
 
 ## Totals (cumulative)
 
-- **Releases**: 150 · **Merged PRs**: 15464 · **Open PRs**: 346 · **Closed issues**: 12307 · **Open issues**: 1930 · **Commits**: 42628
+- **Releases**: 150 · **Merged PRs**: 15468 · **Open PRs**: 342 · **Closed issues**: 12312 · **Open issues**: 1927 · **Commits**: 42632
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 135 | 66 | 48 | 34 | 183 |
-| last60d | 2026-09-29 | 2 | 376 | 99 | 77 | 44 | 410 |
-| 90d | 2026-08-30 | 3 | 624 | 132 | 111 | 55 | 731 |
-| last180d | 2026-06-01 | 7 | 1195 | 174 | 211 | 97 | 1409 |
-| 360d | 2025-12-03 | 15 | 1846 | 236 | 403 | 152 | 2560 |
-| last720d | 2024-12-08 | 29 | 3257 | 295 | 969 | 334 | 4954 |
+| 30d | 2026-10-30 | 1 | 139 | 60 | 50 | 33 | 153 |
+| last60d | 2026-09-30 | 2 | 367 | 95 | 79 | 43 | 362 |
+| 90d | 2026-08-31 | 3 | 627 | 128 | 113 | 53 | 653 |
+| last180d | 2026-06-02 | 7 | 1195 | 170 | 215 | 95 | 1381 |
+| 360d | 2025-12-04 | 14 | 1843 | 230 | 406 | 150 | 2517 |
+| last720d | 2024-12-09 | 28 | 3252 | 291 | 963 | 331 | 4949 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for numpy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:22:32Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:54:59Z._
