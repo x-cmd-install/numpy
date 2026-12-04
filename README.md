@@ -14,13 +14,13 @@ x install numpy
 
 ## Code insight
 
-Total: **592,027** lines of code across **1627** files in the top 5 languages.
+Total: **591,094** lines of code across **1481** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 227,232 | 16,111 | 32,415 | 497 |
+| Python | 227,224 | 16,112 | 32,413 | 497 |
 | C | 170,978 | 83,608 | 29,535 | 182 |
-| ReStructuredText | 94,145 | 0 | 25,445 | 689 |
+| ReStructuredText | 93,223 | 0 | 25,374 | 543 |
 | CHeader | 31,755 | 8,009 | 4,494 | 232 |
 | Svg | 20,767 | 11 | 6 | 27 |
 
@@ -31,8 +31,8 @@ Overall score: **8.7 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.5.5` (2026-11-15)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-04
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 33,612 · **Forks**: 13,101 · **Open issues**: 14,246 · **Contributors**: 1,981
+- **Stars**: 33,628 · **Forks**: 13,105 · **Open issues**: 14,250 · **Contributors**: 1,982
 
 ## Totals (cumulative)
 
-- **Releases**: 150 · **Merged PRs**: 15498 · **Open PRs**: 345 · **Closed issues**: 12326 · **Open issues**: 1920 · **Commits**: 42708
+- **Releases**: 150 · **Merged PRs**: 15504 · **Open PRs**: 351 · **Closed issues**: 12333 · **Open issues**: 1917 · **Commits**: 42714
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 157 | 64 | 58 | 31 | 207 |
-| last60d | 2026-10-03 | 2 | 383 | 98 | 87 | 40 | 416 |
-| 90d | 2026-09-03 | 3 | 634 | 133 | 118 | 48 | 721 |
-| last180d | 2026-06-05 | 6 | 1211 | 170 | 223 | 93 | 1458 |
-| 360d | 2025-12-07 | 14 | 1868 | 231 | 413 | 146 | 2598 |
-| last720d | 2024-12-12 | 28 | 3268 | 293 | 960 | 323 | 4994 |
+| 30d | 2026-11-04 | 1 | 157 | 70 | 55 | 32 | 213 |
+| last60d | 2026-10-05 | 2 | 368 | 103 | 87 | 42 | 422 |
+| 90d | 2026-09-05 | 3 | 629 | 136 | 119 | 51 | 727 |
+| last180d | 2026-06-07 | 6 | 1214 | 174 | 224 | 95 | 1464 |
+| 360d | 2025-12-09 | 14 | 1860 | 237 | 411 | 149 | 2604 |
+| last720d | 2024-12-14 | 28 | 3269 | 299 | 960 | 325 | 4987 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for numpy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:59:24Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:12:38Z._
