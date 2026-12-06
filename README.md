@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 33,648 · **Forks**: 13,107 · **Open issues**: 14,255 · **Contributors**: 1,983
+- **Stars**: 33,651 · **Forks**: 13,107 · **Open issues**: 14,256 · **Contributors**: 1,983
 
 ## Totals (cumulative)
 
-- **Releases**: 150 · **Merged PRs**: 15511 · **Open PRs**: 348 · **Closed issues**: 12340 · **Open issues**: 1915 · **Commits**: 42718
+- **Releases**: 150 · **Merged PRs**: 15511 · **Open PRs**: 353 · **Closed issues**: 12342 · **Open issues**: 1914 · **Commits**: 42718
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 153 | 69 | 59 | 32 | 217 |
-| last60d | 2026-10-06 | 2 | 358 | 96 | 93 | 41 | 426 |
-| 90d | 2026-09-06 | 3 | 630 | 130 | 124 | 49 | 731 |
-| last180d | 2026-06-08 | 6 | 1218 | 171 | 229 | 94 | 1467 |
-| 360d | 2025-12-10 | 14 | 1862 | 234 | 418 | 146 | 2607 |
-| last720d | 2024-12-15 | 28 | 3269 | 296 | 965 | 322 | 4989 |
+| 30d | 2026-11-06 | 1 | 146 | 72 | 57 | 32 | 173 |
+| last60d | 2026-10-07 | 2 | 331 | 101 | 93 | 42 | 346 |
+| 90d | 2026-09-07 | 2 | 623 | 133 | 121 | 50 | 649 |
+| last180d | 2026-06-09 | 6 | 1216 | 176 | 229 | 94 | 1422 |
+| 360d | 2025-12-11 | 14 | 1857 | 238 | 417 | 146 | 2567 |
+| last720d | 2024-12-16 | 28 | 3266 | 301 | 963 | 322 | 4980 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for numpy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:26:14Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:12:06Z._
