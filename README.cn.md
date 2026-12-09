@@ -14,13 +14,13 @@ x install numpy
 
 ## 代码洞察
 
-合计: **591,145** 行代码（覆盖前 5 种语言、共 **1482** 个文件）。
+合计: **591,648** 行代码（覆盖前 5 种语言、共 **1484** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 227,284 | 16,109 | 32,418 | 497 |
+| Python | 227,305 | 16,109 | 32,422 | 497 |
 | C | 170,967 | 83,608 | 29,535 | 182 |
-| ReStructuredText | 93,224 | 0 | 25,374 | 544 |
+| ReStructuredText | 93,706 | 0 | 25,457 | 546 |
 | CHeader | 31,756 | 8,009 | 4,494 | 232 |
 | Svg | 20,767 | 11 | 6 | 27 |
 
@@ -31,8 +31,8 @@ x install numpy
 评分最低的几项:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 
 ## 源代码
 
@@ -42,36 +42,27 @@ x install numpy
 
 ## 发布
 
-- **最新版本**: `v2.5.5` (2026-11-15)
-- **最近提交**: 2026-12-06
-- **Release 含资产**: 3 个
+- **最新版本**: `v2.6.0rc1` (2026-12-08)
+- **最近提交**: 2026-12-08
 
 ## 流行度
 
-- **Star**: 33,678 · **Fork**: 13,106 · **开放 issue**: 14,259 · **贡献者**: 1,983
+- **Star**: 33,690 · **Fork**: 13,110 · **开放 issue**: 14,260 · **贡献者**: 1,983
 
 ## 累计统计
 
-- **发布数**: 150 · **已合并 PR**: 15516 · **开放 PR**: 353 · **已关闭 issue**: 12342 · **开放 issue**: 1917 · **提交数**: 42720
+- **发布数**: 151 · **已合并 PR**: 15521 · **开放 PR**: 355 · **已关闭 issue**: 12343 · **开放 issue**: 1917 · **提交数**: 42724
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 148 | 70 | 55 | 35 | 175 |
-| last60d | 2026-10-09 | 2 | 318 | 99 | 92 | 45 | 348 |
-| 90d | 2026-09-09 | 2 | 609 | 130 | 120 | 53 | 651 |
-| last180d | 2026-06-11 | 6 | 1213 | 172 | 227 | 95 | 1424 |
-| 360d | 2025-12-13 | 14 | 1857 | 238 | 416 | 149 | 2569 |
-| last720d | 2024-12-18 | 28 | 3263 | 301 | 956 | 321 | 4964 |
-
-## Release 资产
-
-| 资产 | 大小 | 目标平台 |
-|------|-----:|----------|
-| [2.5.5-changelog.rst](https://github.com/numpy/numpy/releases/download/v2.5.5/2.5.5-changelog.rst) | 4.5 KiB | `other` |
-| [numpy-2.5.5.tar.gz](https://github.com/numpy/numpy/releases/download/v2.5.5/numpy-2.5.5.tar.gz) | 19.9 MiB | `native/unknown` |
-| [README.rst](https://github.com/numpy/numpy/releases/download/v2.5.5/README.rst) | 5.3 KiB | `other` |
+| 30d | 2026-11-09 | 2 | 147 | 71 | 55 | 36 | 180 |
+| last60d | 2026-10-10 | 3 | 321 | 101 | 93 | 45 | 353 |
+| 90d | 2026-09-10 | 3 | 594 | 132 | 120 | 54 | 656 |
+| last180d | 2026-06-12 | 7 | 1211 | 174 | 227 | 96 | 1429 |
+| 360d | 2025-12-14 | 15 | 1860 | 240 | 417 | 150 | 2574 |
+| last720d | 2024-12-19 | 29 | 3265 | 303 | 954 | 321 | 4961 |
 
 ## 改进这些数据
 
@@ -82,4 +73,4 @@ numpy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:37:38Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T13:03:26Z._
