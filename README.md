@@ -31,8 +31,8 @@ Overall score: **8.8 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.6.0rc1` (2026-11-15)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 33,710 · **Forks**: 13,145 · **Open issues**: 14,289 · **Contributors**: 1,990
+- **Stars**: 33,718 · **Forks**: 13,149 · **Open issues**: 14,293 · **Contributors**: 1,990
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 15596 · **Open PRs**: 360 · **Closed issues**: 12411 · **Open issues**: 1878 · **Commits**: 42792
+- **Releases**: 151 · **Merged PRs**: 15597 · **Open PRs**: 362 · **Closed issues**: 12412 · **Open issues**: 1881 · **Commits**: 42794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 153 | 70 | 56 | 37 | 138 |
-| last60d | 2026-10-21 | 2 | 294 | 104 | 97 | 51 | 348 |
-| 90d | 2026-09-21 | 3 | 558 | 137 | 126 | 59 | 578 |
-| last180d | 2026-06-23 | 6 | 1209 | 181 | 233 | 104 | 1405 |
-| 360d | 2025-12-25 | 14 | 1877 | 247 | 423 | 154 | 2547 |
-| last720d | 2024-12-30 | 28 | 3325 | 311 | 964 | 322 | 4980 |
+| 30d | 2026-11-21 | 1 | 153 | 69 | 53 | 38 | 140 |
+| last60d | 2026-10-22 | 2 | 290 | 106 | 96 | 54 | 350 |
+| 90d | 2026-09-22 | 3 | 553 | 137 | 127 | 61 | 580 |
+| last180d | 2026-06-24 | 6 | 1204 | 182 | 230 | 106 | 1407 |
+| 360d | 2025-12-26 | 14 | 1873 | 248 | 422 | 157 | 2549 |
+| last720d | 2024-12-31 | 28 | 3324 | 313 | 964 | 325 | 4980 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for numpy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:51:08Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:20:22Z._
