@@ -42,36 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.6.0rc1` (2026-11-15)
+- **Latest**: `v2.6.0` (2026-12-28)
 - **Last commit**: 2026-12-28
-- **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 33,792 · **Forks**: 13,175 · **Open issues**: 14,302 · **Contributors**: 1,992
+- **Stars**: 33,799 · **Forks**: 13,185 · **Open issues**: 14,303 · **Contributors**: 1,992
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 15626 · **Open PRs**: 366 · **Closed issues**: 12422 · **Open issues**: 1880 · **Commits**: 42813
+- **Releases**: 152 · **Merged PRs**: 15627 · **Open PRs**: 371 · **Closed issues**: 12423 · **Open issues**: 1880 · **Commits**: 42813
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 138 | 63 | 35 | 30 | 109 |
-| last60d | 2026-10-29 | 2 | 287 | 106 | 92 | 56 | 335 |
-| 90d | 2026-09-29 | 3 | 533 | 133 | 124 | 63 | 556 |
-| last180d | 2026-07-01 | 6 | 1192 | 187 | 218 | 108 | 1361 |
-| 360d | 2026-01-02 | 14 | 1875 | 252 | 422 | 158 | 2424 |
-| last720d | 2025-01-07 | 28 | 3330 | 316 | 959 | 322 | 4966 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [2.5.5-changelog.rst](https://github.com/numpy/numpy/releases/download/v2.5.5/2.5.5-changelog.rst) | 4.5 KiB | `other` |
-| [numpy-2.5.5.tar.gz](https://github.com/numpy/numpy/releases/download/v2.5.5/numpy-2.5.5.tar.gz) | 19.9 MiB | `native/unknown` |
-| [README.rst](https://github.com/numpy/numpy/releases/download/v2.5.5/README.rst) | 5.3 KiB | `other` |
+| 30d | 2026-11-29 | 2 | 137 | 65 | 35 | 29 | 109 |
+| last60d | 2026-10-30 | 3 | 288 | 112 | 92 | 56 | 335 |
+| 90d | 2026-09-30 | 4 | 521 | 140 | 124 | 63 | 556 |
+| last180d | 2026-07-02 | 7 | 1176 | 194 | 219 | 108 | 1361 |
+| 360d | 2026-01-03 | 15 | 1872 | 259 | 422 | 158 | 2424 |
+| last720d | 2025-01-08 | 29 | 3328 | 323 | 958 | 322 | 4959 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for numpy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:25:50Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:01:16Z._
