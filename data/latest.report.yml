@@ -2,105 +2,105 @@ about:
   description: "The fundamental package for scientific computing with Python."
   license: NOASSERTION
   homepage: https://numpy.org
-  head: c54432c
+  head: 19f26db
   archived: false
   latestVersion: "v2.6.0"
   latestRelease: "v2.6.0"
   latestPrerelease: "v2.6.0rc1"
-  collectedAt: 2027-01-01T07:40:52Z
+  collectedAt: 2027-01-02T07:35:32Z
 timeline:
   created: 2010-09-13
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-28
   lastRelease: 2026-12-28
   lastPrerelease: 2026-12-08
 popularity:
-  star: 33807
+  star: 33829
   watcher: 650
-  fork: 13215
+  fork: 13222
   release: 152
   contributor: 1999
-  pullRequest: 19485
-  issue: 14316
+  pullRequest: 19493
+  issue: 14317
 language:
-  Python: 14651166
-  C: 6622281
-  C++: 846817
+  Python: 14654738
+  C: 6622772
+  C++: 846981
   Cython: 163562
   Meson: 104161
-  Fortran: 46383
+  Fortran: 47848
   Shell: 6218
   sed: 5706
   Smarty: 4129
   Makefile: 1716
-totalBytes: 22452139
+totalBytes: 22457831
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 132
-    openPR: 53
-    closedIssue: 38
-    openIssue: 34
-    commit: 134
+    openPR: 51
+    closedIssue: 39
+    openIssue: 30
+    commit: 140
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 3
-    mergedPR: 299
+    mergedPR: 301
     openPR: 92
-    closedIssue: 98
-    openIssue: 62
-    commit: 365
+    closedIssue: 97
+    openIssue: 59
+    commit: 371
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 4
-    mergedPR: 527
-    openPR: 120
-    closedIssue: 130
-    openIssue: 68
-    commit: 586
+    mergedPR: 531
+    openPR: 119
+    closedIssue: 132
+    openIssue: 66
+    commit: 592
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
-    mergedPR: 1179
+    mergedPR: 1169
     openPR: 172
-    closedIssue: 225
-    openIssue: 112
-    commit: 1391
+    closedIssue: 228
+    openIssue: 110
+    commit: 1397
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 15
     mergedPR: 1874
     openPR: 234
     closedIssue: 422
-    openIssue: 163
-    commit: 2454
+    openIssue: 161
+    commit: 2460
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 29
-    mergedPR: 3334
+    mergedPR: 3340
     openPR: 288
-    closedIssue: 959
-    openIssue: 328
-    commit: 4954
+    closedIssue: 962
+    openIssue: 326
+    commit: 4957
 total:
   release: 152
-  mergedPR: 15646
+  mergedPR: 15652
   openPR: 329
-  closedIssue: 12432
-  openIssue: 1884
-  commit: 42836
+  closedIssue: 12435
+  openIssue: 1882
+  commit: 42841
 ---
 path: /home/runner/.x-repo/github.com/numpy/numpy
-collectedAt: 2027-01-01T07:41:23Z
+collectedAt: 2027-01-02T07:36:02Z
 loc:
   Python:
-    code: 227854
-    comments: 16155
-    blanks: 32522
+    code: 227932
+    comments: 16161
+    blanks: 32536
     files: 497
   C:
-    code: 170938
+    code: 170941
     comments: 83609
     blanks: 29518
     files: 182
@@ -120,7 +120,7 @@ loc:
     blanks: 6
     files: 27
   Cpp:
-    code: 19192
+    code: 19193
     comments: 2209
     blanks: 2844
     files: 41
@@ -145,10 +145,10 @@ loc:
     blanks: 338
     files: 10
   FortranModern:
-    code: 1287
+    code: 1332
     comments: 59
-    blanks: 143
-    files: 75
+    blanks: 149
+    files: 76
   Autoconf:
     code: 761
     comments: 246
@@ -235,15 +235,15 @@ loc:
     blanks: 140
     files: 16
 total:
-  code: 594686
-  comments: 114278
-  blanks: 98476
-  files: 1800
+  code: 594813
+  comments: 114284
+  blanks: 98496
+  files: 1801
 ---
-date: "2026-12-31T19:52:47Z"
+date: "2027-01-02T01:27:35Z"
 repo:
   name: github.com/numpy/numpy
-  commit: c54432c9fd99524b11c150b0cead4171cb2628a5
+  commit: 19f26db5eb625885d1eb63bf7de0070423ee2595
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
@@ -251,7 +251,7 @@ score: 8.7
 checks:
   - name: Code-Review
     score: 9
-    reason: Found 24/25 approved changesets -- score normalized to 9
+    reason: Found 25/26 approved changesets -- score normalized to 9
     details: null
   - name: Dependency-Update-Tool
     score: 10
@@ -271,6 +271,10 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
   - name: Token-Permissions
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
@@ -305,10 +309,6 @@ checks:
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/wheels.yml:24'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/windows.yml:19'
       - 'Info: found token with ''none'' permissions: .github/workflows/zizmor.yml:1'
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -328,39 +328,39 @@ checks:
       - 'Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:151'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/compiler_sanitizers.yml:227'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/lint.yml:43'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:344'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:345'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:165'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:203'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:210'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:215'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:225'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:253'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:254'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:257'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:395'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:396'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:397'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:401'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:122'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:129'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:138'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:253'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:254'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:257'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:300'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:301'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:302'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:305'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:309'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:317'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:395'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:396'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:397'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:401'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:214'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:243'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:371'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:344'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux.yml:345'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:408'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:80'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:81'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:243'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:214'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:276'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:286'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:306'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:307'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_blas.yml:371'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_riscv64.yml:68'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_simd.yml:131'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/linux_simd.yml:205'
@@ -372,12 +372,6 @@ checks:
       - 'Info: 102 out of 102 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:  20 out of  20 third-party GitHubAction dependencies pinned'
       - 'Info:   1 out of  49 pipCommand dependencies pinned'
-  - name: License
-    score: 9
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE.txt:0'
-      - 'Warn: project license file does not contain an FSF or OSI license.'
   - name: Vulnerabilities
     score: 10
     reason: 0 existing vulnerabilities detected
@@ -387,7 +381,26 @@ checks:
     reason: SAST tool detected but not run on all commits
     details:
       - 'Info: SAST configuration detected: CodeQL'
-      - 'Warn: 28 commits out of 30 are checked with a SAST tool'
+      - 'Warn: 27 commits out of 30 are checked with a SAST tool'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: OSSFuzz integration found'
+  - name: License
+    score: 9
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.txt:0'
+      - 'Warn: project license file does not contain an FSF or OSI license.'
+  - name: Security-Policy
+    score: 9
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: github.com/numpy/.github/SECURITY.md:1'
+      - 'Info: Found linked content: github.com/numpy/.github/SECURITY.md:1'
+      - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
+      - 'Info: Found text in security policy: github.com/numpy/.github/SECURITY.md:1'
   - name: Branch-Protection
     score: 3
     reason: branch protection is not maximal on development and all release branches
@@ -404,22 +417,9 @@ checks:
       - 'Info: immutable release: v2.5.5: https://api.github.com/repos/numpy/numpy/releases/446447034'
       - 'Info: immutable release: v2.5.4: https://api.github.com/repos/numpy/numpy/releases/409215766'
       - 'Info: immutable release: v2.5.3: https://api.github.com/repos/numpy/numpy/releases/383648423'
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: OSSFuzz integration found'
-  - name: Security-Policy
-    score: 9
-    reason: security policy file detected
-    details:
-      - 'Info: security policy file detected: github.com/numpy/.github/SECURITY.md:1'
-      - 'Info: Found linked content: github.com/numpy/.github/SECURITY.md:1'
-      - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
-      - 'Info: Found text in security policy: github.com/numpy/.github/SECURITY.md:1'
   - name: CI-Tests
     score: 10
-    reason: 27 out of 27 merged PRs checked by a CI test -- score normalized to 10
+    reason: 28 out of 28 merged PRs checked by a CI test -- score normalized to 10
     details: null
   - name: Contributors
     score: 10
